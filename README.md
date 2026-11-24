@@ -1,4 +1,4 @@
-# Household reliance on earnings and psychological distress around redundancy
+# Beyond current income: household reliance on earnings and psychological distress around redundancy in a UK longitudinal study
 
 Analysis code for the paper *Household reliance on earnings and psychological distress around redundancy: a UK longitudinal study* (under review; reference to be added).
 
