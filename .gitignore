@@ -1,0 +1,12 @@
+# licensed data and anything derived from it at person level
+work/
+UKDA-6614-stata/
+*.dta
+*.parquet
+*.npz
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
