@@ -1,6 +1,6 @@
 # Beyond current income: household reliance on earnings and psychological distress around redundancy in a UK longitudinal study
 
-Analysis code for the paper *Beyond current income: household reliance on earnings and psychological distress around redundancy in a UK longitudinal study* (under review; reference to be added).
+Analysis code for the paper *Beyond current income: household vulnerability to earnings loss and psychological distress around redundancy in a UK longitudinal study* (under review; reference to be added).
 
 The scripts take the Understanding Society files as downloaded from the UK Data Service and produce the main estimates in the paper: the primary stacked difference-in-differences contrast with its bootstrap interval, the interview-timing sensitivity analyses, the screening-positive (GHQ caseness) results, the paired analysis by employment pathway, the split-sample check of the cut-off, and Table 1.
 
